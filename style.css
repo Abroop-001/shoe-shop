@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background-color: #ff7a00;
+    color: white;
+    border-radius: 30px;
+}
+
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+
+.login a {
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+.nav-links a:hover,
+.login a:hover {
+    color: #333;
+    border-color: #333;
+}
+.info-section {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f5f5f5;
+}
+
+.info-section h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.info-section p {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+.product-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+    background-color: #f5f5f5;
+}
+
+.product {
+    text-align: center;
+}
+
+.product img {
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.product button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background-color: #ff7a00;
+    color: white;
+    cursor: pointer;
+}
+
+.product button:hover {
+    background-color: #333;
+}.about-section {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 60px;
+    background-color: #ffffff;
+}
+
+
+.about-image img {
+    width: 700px;
+    height: 500px;
+    object-fit: cover;
+}
+
+
+.about-text {
+    max-width: 500px;
+}
+
+.about-text h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.about-text p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+.footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333;
+    color: white;
+    font-size: 14px;
+}
